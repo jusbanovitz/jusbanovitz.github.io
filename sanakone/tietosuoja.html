@@ -7,7 +7,7 @@
 <style>
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; color: #1d2024;
          background: #f6f4ef; margin: 0; }
-  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; overflow-wrap: break-word; }
   h1 { font-size: 1.6rem; margin-bottom: .25rem; }
   h2 { font-size: 1.15rem; margin-top: 2rem; }
   .meta { color: #5d636b; margin-top: 0; }
@@ -20,62 +20,100 @@
 <main>
 <h1>Sanakone – tietosuojaseloste</h1>
 <p class="meta">Sovellus: Sanakone: Suomalainen sanapeli (fi.sanakone.app)<br>
-Kehittäjä: Jusbanovitz<br>
-Voimassa 21.12.2026 alkaen</p>
+Kehittäjä ja rekisterinpitäjä: Jussi Kettunen<br>
+Voimassa 23.12.2026 alkaen</p>
 
 <h2>Lyhyesti</h2>
-<p>Sanakone ei kerää sinusta tietoja. Pelissä ei ole käyttäjätiliä, mainoksia, analytiikkaa eikä kehittäjän
-palvelinta. Pelitietosi tallentuvat vain omaan puhelimeesi.</p>
-
-<h2>Puhelimeen tallentuvat tiedot</h2>
-<p>Sovellus tallentaa laitteellesi:</p>
 <ul>
-  <li>asetuksesi, kuten ulkoasun, äänet ja sanastovalinnat</li>
-  <li>itse antamasi pelaajanimen (vapaaehtoinen)</li>
-  <li>pelihistorian ja tilastot</li>
-  <li>sanastoilmoitukset, jos merkitset sanan puuttuvaksi tai väärin luokitelluksi.</li>
+  <li>Sanakoneessa ei ole käyttäjätiliä, mainoksia eikä ostoksia.</li>
+  <li>Yksinpelin tulokset tallentuvat omalle laitteellesi.</li>
+  <li>Moninpelissä nimesi, sanasi ja tuloksesi siirtyvät muiden pelaajien laitteille ja tallentuvat niille.</li>
+  <li>Peli ei lähetä pelitietoja kehittäjälle. Kehittäjällä ei ole pelipalvelinta.</li>
+  <li>Google voi kerätä teknisiä tietoja lähiyhteyden toiminnasta.</li>
 </ul>
-<p>Nämä tiedot eivät lähde puhelimesta, eivätkä ne siirry varmuuskopioon. Ne poistuvat, kun poistat sovelluksen tai
-tyhjennät sen tiedot puhelimen asetuksista.</p>
+
+<h2>Laitteellesi tallentuvat tiedot</h2>
+<p>Sovellus tarvitsee näitä tietoja pelaamiseen, asetustesi muistamiseen ja tilastojen näyttämiseen.</p>
+<ul>
+  <li>asetuksesi, kuten ulkoasu, äänet ja sanastovalinnat</li>
+  <li>pelaajanimesi, jos annat sen</li>
+  <li>satunnaisesti luotu pelaajatunniste, jolla peli tunnistaa saman pelaajan eri kierroksilla</li>
+  <li>pelihistoriasi: ruudukot, sanat, kirjainreitit, pisteet ja pelausajat. Moninpelistä tallentuvat samat tiedot
+      myös muista pelaajista.</li>
+</ul>
 
 <h2>Moninpeli</h2>
-<p>Moninpelissä puhelimet ovat yhteydessä suoraan toisiinsa, joko saman Wi-Fi-verkon kautta tai lähiyhteydellä
-(Bluetooth tai Wi-Fi Direct). Tiedot eivät kulje kehittäjän tai muun palvelimen kautta.</p>
-<p>Kun luot pelihuoneen tai liityt siihen, sovellus lähettää muille saman huoneen pelaajille:</p>
+<p>Moninpeli toimii suoraan pelaajien laitteiden välillä. Huoneen luoneen pelaajan eli isännän laite välittää
+tiedot muille osallistujille.</p>
+<p><strong>Ennen hyväksyntää</strong> lähistöllä tai samassa Wi-Fi-verkossa olevat voivat nähdä avoimesta pelihuoneesta
+satunnaisen huonetunnuksen, pelaajamäärän ja sen, onko kierros käynnissä. Wi-Fi-verkossa näkyy myös laitteen
+verkko-osoite. Pelaajanimesi ja pelaajatunnisteesi eivät näy.</p>
+<p><strong>Kun liityt huoneeseen,</strong> sinä ja isäntä vertaatte laitteiden näyttämää koodia ja hyväksytte yhteyden.
+Vasta sen jälkeen nimesi ja pelaajatunnisteesi lähetetään isännälle. Huoneeseen päästyäsi osallistujat saavat</p>
 <ul>
-  <li>pelaajanimesi</li>
-  <li>sovelluksen arpoman pelaajatunnisteen, jolla peli erottaa pelaajat toisistaan</li>
-  <li>pelin asetukset, löytämäsi sanat ja pisteesi.</li>
+  <li>toistensa pelaajanimet, pelaajatunnisteet ja valmiustilat</li>
+  <li>pelin asetukset ja ruudukon</li>
+  <li>kierroksen päätyttyä toistensa hyväksytyt sanat, hylätyt sanayritykset, kirjainreitit, pisteet ja sijoitukset.</li>
 </ul>
-<p>Pelihuoneen nimessä näkyy huoneen luoneen pelaajan nimi. Sen voivat nähdä samassa Wi-Fi-verkossa tai lähistöllä
-olevat Sanakoneen käyttäjät, kun he hakevat pelihuoneita. Huone lakkaa näkymästä, kun se suljetaan.</p>
-<p>Lähiyhteys käyttää Google Play -palveluiden Nearby Connections -toimintoa. Google Play -palveluihin sovelletaan
-<a href="https://policies.google.com/privacy?hl=fi">Googlen tietosuojakäytäntöä</a>.</p>
+<p>Isännän laite saa sanayrityksesi jo kierroksen aikana. Valmis kierros tallentuu kaikkien osallistujien
+pelihistoriaan, ja he voivat katsella sitä myöhemmin. Jos poistut kesken kierroksen ja muut jatkavat, nimesi ja siihen
+asti kirjatut sanasi voivat tallentua heidän laitteilleen.</p>
+<p><strong>Käytä nimimerkkiä.</strong> Muut pelaajat näkevät nimen, ja se jää heidän pelihistoriaansa. Tämä on
+tärkeää erityisesti, jos pelaaja on alaikäinen.</p>
+
+<h2>Yhteyksien suojaus</h2>
+<p>Pelitiedot siirtyvät salattuina sekä Wi-Fi-verkossa että lähiyhteydellä. Koodin vertaaminen varmistaa, että yhteys
+syntyy oikeiden laitteiden välille. Hylkää yhteys, jos koodit eroavat. Pelihuoneen ilmoitus lähistölle on julkinen,
+jotta muut löytävät huoneen.</p>
+
+<h2>Googlen keräämät tekniset tiedot</h2>
+<p>Lähiyhteys käyttää Google Play ‑palveluiden Nearby Connections ‑toimintoa. Googlen mukaan se kerää</p>
+<ul>
+  <li>tietoja yhteyden nopeudesta ja luotettavuudesta</li>
+  <li>laitteen mallin, maan, ohjelmistoversion ja sovelluksen pakettinimen.</li>
+</ul>
+<p>Google käyttää tietoja toiminnon parantamiseen. Voit sallia tai estää keruun laitteen asetuksista kohdasta Google
+ja sen käyttö- ja diagnostiikkatiedot. Lue lisää <a href="https://developers.google.com/nearby/connections/overview">Googlen
+kuvauksesta (englanniksi)</a> ja <a href="https://policies.google.com/privacy?hl=fi">Googlen tietosuojakäytännöstä</a>.</p>
+<p>Jos lataat sovelluksen Google Playsta ja olet sallinut käyttö- ja diagnostiikkatietojen jakamisen, Google voi näyttää
+kehittäjälle tietoja sovelluksen kaatumisista ja suorituskyvystä.</p>
+
+<h2>Palaute sähköpostilla</h2>
+<p>Anna palautetta ‑toiminto avaa oman sähköpostisovelluksesi. Viestin otsikossa on valmiina pelin versio. Kirjoitat ja
+lähetät viestin itse. Kehittäjä saa sähköpostiosoitteesi, lähettäjänimesi ja viestisi sisällön ja käyttää niitä
+palautteen käsittelyyn ja sinulle vastaamiseen. Viesti kulkee sähköpostipalveluiden kautta, ja kehittäjän
+sähköposti on Googlen Gmail-palvelussa.</p>
+<p>Käsittely perustuu kehittäjän oikeutettuun etuun käsitellä palautetta ja kehittää peliä. Viestit säilytetään
+12 kuukautta siitä, kun asian käsittely on päättynyt. Sen jälkeen ne poistetaan.</p>
+
+<h2>Säilytys ja poistaminen</h2>
+<p>Tiedot säilyvät laitteellasi, kunnes poistat ne. Voit poistaa kaikki pelatut kierrokset ja niistä lasketut tilastot
+pelin asetuksista: Muut ja Tyhjennä pelihistoria ja tilastot. Pelaajanimesi, pelaajatunnisteesi ja asetuksesi säilyvät
+silloin. Yksittäisiä kierroksia ei voi poistaa.</p>
+<p>Kaikki tiedot, myös pelaajatunnisteen, voit poistaa tyhjentämällä Sanakoneen tiedot Androidin asetuksista tai
+poistamalla sovelluksen.</p>
+<p>Omien tietojesi poistaminen ei poista niitä muiden pelaajien laitteilta. Kehittäjä ei pääse pelaajien laitteille
+eikä voi poistaa tietoja niiltä. Voit pyytää muita pelaajia poistamaan tiedot.</p>
+<p>Sanakone ei tallenna pelitietoja Androidin pilvivarmuuskopioon. Joissakin laitteissa ne voivat siirtyä uuteen
+laitteeseen, kun siirrät tiedot suoraan vanhasta laitteesta.</p>
 
 <h2>Käyttöoikeudet</h2>
 <ul>
-  <li><strong>Lähellä olevat laitteet</strong> (Bluetooth ja Wi-Fi): lähipeliin ilman yhteistä Wi-Fi-verkkoa.
-      Lupaa kysytään vasta, kun luot pelihuoneen tai liityt siihen. Ilman lupaa moninpeli toimii Wi-Fi-verkossa.</li>
-  <li><strong>Sijainti</strong> (vain Android 12 ja vanhemmat): Android vaatii sen Bluetooth-laitteiden hakuun.
-      Sanakone ei lue eikä tallenna sijaintiasi.</li>
-  <li><strong>Verkkoyhteys</strong>: yhteyksiin pelaajien laitteiden välillä lähiverkossa.</li>
+  <li><strong>Lähellä olevat laitteet</strong> (Bluetooth ja Wi-Fi): moninpeliin lähiyhteydellä. Lupaa kysytään,
+      kun luot pelihuoneen tai liityt siihen. Ilman lupaa moninpeli toimii yhteisessä Wi-Fi-verkossa.</li>
+  <li><strong>Sijainti</strong> (vain Android 12 ja vanhemmat): lähiyhteys vaatii sen lähellä olevien laitteiden
+      hakuun. Sanakone ei lue eikä tallenna sijaintiasi.</li>
+  <li><strong>Verkkoyhteys ja Wi-Fi-tila</strong>: laitteiden välisiin yhteyksiin.</li>
   <li><strong>Värinä</strong>: pelin tuntopalautteeseen.</li>
 </ul>
 
-<h2>Google Play</h2>
-<p>Sovellus ladataan Google Playsta, ja Googlen palveluihin sovelletaan Googlen omia ehtoja. Jos olet sallinut sen
-puhelimesi asetuksissa, Google voi välittää kehittäjälle koosteita sovelluksen kaatumisista. Kehittäjä ei saa niistä
-tietoa siitä, kuka sovellusta käyttää.</p>
-
-<h2>Lapset</h2>
-<p>Sanakone ei kerää tietoja keneltäkään, myöskään lapsilta.</p>
+<h2>Oikeutesi ja yhteydenotto</h2>
+<p>Rekisterinpitäjä on Jussi Kettunen. Kysy tietosuojasta osoitteesta <a href="mailto:jusbanovitz@gmail.com">jusbanovitz@gmail.com</a>. Voit pyytää
+nähtäväksi, korjattavaksi tai poistettavaksi tiedot, jotka kehittäjä on saanut sinulta sähköpostilla. Voit myös pyytää
+käsittelyn rajoittamista tai vastustaa käsittelyä. Jos olet tyytymätön vastaukseen, voit tehdä valituksen <a href="https://tietosuoja.fi/">tietosuojavaltuutetulle</a>.</p>
 
 <h2>Muutokset</h2>
-<p>Jos sovellukseen tulee ominaisuus, joka muuttaa tietojen käsittelyä, tämä seloste päivitetään ennen kuin muutos
-julkaistaan. Voimassaolopäivä näkyy sivun alussa.</p>
-
-<h2>Yhteystiedot</h2>
-<p>Kysymykset tietosuojasta: <a href="mailto:jusbanovitz@gmail.com">jusbanovitz@gmail.com</a></p>
+<p>Seloste päivitetään, kun tietojen käsittely muuttuu. Päivämäärä näkyy sivun alussa.</p>
 </main>
 </body>
 </html>
